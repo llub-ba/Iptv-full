@@ -1,0 +1,71 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Sports",beIN Sports FR 1
+http://iptv.am000.tv:8000/live/add17/add17/16.ts
+#EXTINF:-1 group-title="Sports",beIN Sports FR 2
+http://iptv.am000.tv:8000/live/add17/add17/17.ts
+#EXTINF:-1 group-title="Sports",beIN Sports FR 3
+http://iptv.am000.tv:8000/live/add17/add17/566.ts
+#EXTINF:-1 group-title="Sports",AD Sports 1
+http://iptv.am000.tv:8000/live/add17/add17/89.ts
+#EXTINF:-1 group-title="Sports",AD Sports 2
+http://iptv.am000.tv:8000/live/add17/add17/114.ts
+#EXTINF:-1 group-title="Sports",AD Sports 3
+http://iptv.am000.tv:8000/live/add17/add17/90.ts
+#EXTINF:-1 group-title="Sports",Dubai Sports 1
+http://iptv.am000.tv:8000/live/add17/add17/648.ts
+#EXTINF:-1 group-title="Sports",Dubai Sports 3
+http://iptv.am000.tv:8000/live/add17/add17/646.ts
+#EXTINF:-1 group-title="Sports",Dubai Sports 4
+http://iptv.am000.tv:8000/live/add17/add17/647.ts
+#EXTINF:-1 group-title="Sports",EuroSport ENG
+http://iptv.am000.tv:8000/live/add17/add17/357.ts
+#EXTINF:-1 group-title="Movies",MBC Pro Sports 1
+http://iptv.am000.tv:8000/live/add17/add17/40.ts
+#EXTINF:-1 group-title="Movies",MBC Pro Sports 2
+http://iptv.am000.tv:8000/live/add17/add17/39.ts
+
+#EXTINF:-1 group-title="Entertainment",OSN Yahala HD
+http://iptv.am000.tv:8000/live/add17/add17/383.ts
+#EXTINF:-1 group-title="Entertainment",OSN MBC+Drama
+http://iptv.am000.tv:8000/live/add17/add17/21.ts
+#EXTINF:-1 group-title="Entertainment",OSN Yahala Shabab
+http://iptv.am000.tv:8000/live/add17/add17/24.ts
+#EXTINF:-1 group-title="Entertainment",OSN AlYoum
+http://iptv.am000.tv:8000/live/add17/add17/384.ts
+
+#EXTINF:-1 group-title="Kids",Baraem
+http://iptv.am000.tv:8000/live/add17/add17/54.ts
+#EXTINF:-1 group-title="Kids",Spacetoon
+http://iptv.am000.tv:8000/live/add17/add17/80.ts
+#EXTINF:-1 group-title="Kids",Toyor AlJanah
+http://iptv.am000.tv:8000/live/add17/add17/437.ts
+#EXTINF:-1 group-title="Kids",Jeem
+http://iptv.am000.tv:8000/live/add17/add17/119.ts
+
+#EXTINF:-1 group-title="News",Al Jazeera
+http://iptv.am000.tv:8000/live/add17/add17/87.ts
+#EXTINF:-1 group-title="News",Al Arabiya
+http://iptv.am000.tv:8000/live/add17/add17/71.ts
+#EXTINF:-1 group-title="News",BBC Arabia
+http://iptv.am000.tv:8000/live/add17/add17/100.ts
+
+#EXTINF:-1 group-title="Religion",Saudi Quran
+http://iptv.am000.tv:8000/live/add17/add17/446.ts
+#EXTINF:-1 group-title="Religion",Quran TV
+http://iptv.am000.tv:8000/live/add17/add17/628.ts
+#EXTINF:-1 group-title="Religion",Quran Alfateh
+http://iptv.am000.tv:8000/live/add17/add17/629.ts
+#EXTINF:-1 group-title="Religion",Mecca
+http://iptv.am000.tv:8000/live/add17/add17/107.ts
+
+#EXTINF:-1 group-title="General",MBC 1
+http://iptv.am000.tv:8000/live/add17/add17/48.ts
+#EXTINF:-1 group-title="General",MBC 2
+http://iptv.am000.tv:8000/live/add17/add17/47.ts
+#EXTINF:-1 group-title="General",MBC 3
+http://iptv.am000.tv:8000/live/add17/add17/46.ts
+#EXTINF:-1 group-title="General",MBC 4
+http://iptv.am000.tv:8000/live/add17/add17/45.ts
+#EXTINF:-1 group-title="General",MBC Drama
+http://iptv.am000.tv:8000/live/add17/add17/44.ts
